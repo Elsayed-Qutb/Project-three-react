@@ -13,7 +13,7 @@ export default function Section4() {
 
         <div className="grid grid-cols-1 lg:grid-cols-3 text-center lg:text-start w-full  gap-12">
 
-          <div className="flex flex-col gap-5">
+          <div data-aos="fade-right" className="flex flex-col gap-5">
             <h1 className="font-Fraunces text-[#FDD6BA] font-bold text-[50px]">
               01
             </h1>
@@ -27,7 +27,7 @@ export default function Section4() {
             </p>
           </div>
 
-          <div className="flex flex-col gap-5">
+          <div data-aos="fade-up" className="flex flex-col gap-5">
             <h1 className="font-Fraunces text-[#FDD6BA] font-bold text-[50px]">
               02
             </h1>
@@ -41,7 +41,7 @@ export default function Section4() {
             </p>
           </div>
 
-          <div className="flex flex-col gap-5">
+          <div data-aos="fade-left" className="flex flex-col gap-5">
             <h1 className="font-Fraunces text-[#FDD6BA] font-bold text-[50px]">
               03
             </h1>
